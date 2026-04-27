@@ -1,0 +1,939 @@
+===============================================================
+Runtime: 2024-09-19 01:23:45.669461
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-09-24 18:29:56.342126
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-09-28 21:32:29.045382
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-09-29 06:52:10.428788
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-09-29 11:39:15.140310
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         1
+===============================================================
+
+===============================================================
+Runtime: 2024-09-30 21:24:26.771980
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-01 19:09:40.428166
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 2
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-01 19:11:02.635314
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-02 17:11:33.408292
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-02 21:27:11.540590
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     1
+Number of power Students' Contributions:         1
+===============================================================
+
+===============================================================
+Runtime: 2024-10-04 10:18:38.262516
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-04 22:00:18.553639
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-05 19:38:53.860302
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-06 10:44:11.561392
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    1
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-06 11:07:49.228307
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-06 11:33:39.997528
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-06 15:52:18.452998
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-07 17:49:51.632281
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-08 17:04:54.797042
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 2
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-09 15:49:52.923305
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-09 20:44:44.636811
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-10 07:43:41.756236
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 2
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-10 23:03:05.384070
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     4
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-12 14:48:14.054661
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     4
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-12 16:57:31.403799
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     1
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-12 23:34:17.618690
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     1
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-13 20:33:43.730124
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-13 21:55:47.024928
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         1
+===============================================================
+
+===============================================================
+Runtime: 2024-10-14 19:30:09.334119
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     1
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-18 17:31:36.084178
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-18 17:33:29.709579
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-19 20:34:14.832990
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-20 10:37:29.098147
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 4
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-20 11:24:11.871649
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-20 20:27:05.323327
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-21 19:35:15.073712
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         2
+===============================================================
+
+===============================================================
+Runtime: 2024-10-22 19:00:36.381618
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 3
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-24 13:07:32.819284
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     1
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-26 17:04:56.961956
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-29 16:19:01.189522
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         1
+===============================================================
+
+===============================================================
+Runtime: 2024-10-30 19:47:54.381439
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     2
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-10-30 19:56:38.380217
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-03 10:22:25.255079
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-03 17:28:17.133693
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 4
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-06 14:17:14.035065
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         1
+===============================================================
+
+===============================================================
+Runtime: 2024-11-09 18:33:16.021092
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-09 18:35:48.783695
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-10 08:24:32.015853
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-10 12:14:30.070049
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-10 14:50:41.445391
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-11 05:59:44.243488
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-11 12:59:03.271372
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-11 20:08:50.940011
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-15 17:55:33.473906
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 3
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-18 20:20:59.834389
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-19 21:50:27.106529
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-21 16:20:40.366178
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         1
+===============================================================
+
+===============================================================
+Runtime: 2024-11-21 18:33:44.657117
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-21 21:30:13.084091
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-23 16:41:38.632471
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-23 18:34:37.421425
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-24 09:38:44.245344
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-24 18:01:05.623910
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-24 18:59:13.101316
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-11-29 14:20:56.954781
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         1
+===============================================================
+
+===============================================================
+Runtime: 2024-11-29 14:22:38.427123
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-11 09:50:13.214800
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         1
+===============================================================
+
+===============================================================
+Runtime: 2024-12-11 12:41:47.710486
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-12 17:25:54.899695
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-17 10:58:21.015641
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 2
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-17 20:30:39.758946
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         1
+===============================================================
+
+===============================================================
+Runtime: 2024-12-20 10:48:53.661974
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-22 11:28:13.185527
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         3
+===============================================================
+
+===============================================================
+Runtime: 2024-12-23 14:30:07.485163
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 2
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-23 20:29:46.972337
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         1
+===============================================================
+
+===============================================================
+Runtime: 2024-12-26 12:42:38.911481
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-27 17:08:12.809047
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-30 21:55:58.621899
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-31 10:19:03.201144
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-31 12:19:36.722027
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-31 17:24:31.367088
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-31 17:29:52.241541
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2024-12-31 18:37:41.167663
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2025-01-03 16:31:36.377037
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2025-01-04 20:05:09.082856
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2025-01-10 17:44:05.811718
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2025-01-14 20:38:06.262206
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2025-01-19 09:23:30.686288
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2025-01-19 11:47:28.553463
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2025-01-21 14:50:16.648470
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 2
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2025-01-23 13:09:43.449288
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 1
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2025-01-24 20:05:22.651816
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 3
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2025-02-02 22:16:24.541911
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
+
+===============================================================
+Runtime: 2025-02-03 19:36:28.953077
+The system worked without any logical or other errors.
+Number of Biomedical Students' Contributions:    0
+Number of communication Students' Contributions: 0
+Number of computer Students' Contributions:      0
+Number of Mechanics Students' Contributions:     0
+Number of power Students' Contributions:         0
+===============================================================
